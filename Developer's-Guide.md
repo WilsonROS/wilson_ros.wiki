@@ -88,3 +88,14 @@ The planner node in `scripts/planner.py` performs high level task planning with 
 With the [smach_viewer](http://wiki.ros.org/smach_viewer) you can view the current state of the planning node:
  
 ![WilsonROS SMACH State Machine](Developer's-Guide/WilsonROS_smach_graph.png)
+
+### `WaitForZone` State
+The state machine starts in the state `WaitForZone`. When there is no zone data (the deque is empty), the planner fetches the current result of the zone generator and stays in the `WaitForZone` state. Due to lack of deep object deserialization the nested data has to be deserialized explicitly. This data is not updated till the zone deque is completely empty. When there is zone data (the deque is not empty and contains deque's of waypoints), the state machine changes into the `GotZone` state.
+
+### `GotZone` State 
+This state is similar to the `WaitForZone` state. It process also a deque, but the deque contains Waipoints. These waypoints are our actual measurement points. If there is a waypoint in the deque, the state machine changes into the `GotWaypoint` state. If there is no waypoint (the deque is empty), the planner removes the current zone and changes into the `WaitForZone` state.
+
+### `GotWaypoint` State
+This state is responsible for the actual measurement. It stays in this state, till the waypoint is reached (move_base action server returns GoalStatus `SUCCEEDED`), an error occurred or the timer limit was exceeded (default is 60s, increase this if you get a lot of false positives). Each time the planer sends a `MoveBaseAction` message to the move_base action server. The move_base action server is responsible for the actual movement to the goal point. If the waypoint is not reachable, the robot will stay at it's current position (probably the last successful reached waypoint) and does not start trying to move to the goal point. Currently, the only way to detect this, is to use a timeout. When the waypoint is estimated as reachable, but in reality is not, the robot will crash. To prevent this you have to set all parameters appropriate (e.g. radius of the robot).
+
+When the waypoint is reached or the wait condition was not satisfied (error or timeout occurred), the planner removes the waypoint from the current zone. Then the state machine changes into the `GotZone` state.
