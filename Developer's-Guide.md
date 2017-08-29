@@ -2,7 +2,7 @@ This is the Developer's Guide. It contains the technical details of the implemen
 
 # Building the Robot
 ## Hardware
-The robot used for this project is a Kobuki Turtlebot 2. It can receive commands from
+The robot used for this project is a Kobuki [Turtlebot 2](http://www.turtlebot.com/turtlebot2/). It can receive commands from
 other devices using the [Robot Operating System (ROS)](http://www.ros.org). The robot itself is shaped like a disk
 (see two figures below) and on top a platform can be attached to mount the computing unit and sensors.
 
