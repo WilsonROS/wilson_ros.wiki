@@ -3,14 +3,14 @@ This is the Developer's Guide. It contains the technical details of the implemen
 # Building the Robot
 ## Hardware
 The robot used for this project is a Kobuki Turtlebot 2. It can receive commands from
-other devices using the Robot Operating System (ROS). The robot itself is shaped like a disk
+other devices using the [Robot Operating System (ROS)](http://www.ros.org). The robot itself is shaped like a disk
 (see two figures below) and on top a platform can be attached to mount the computing unit and sensors.
 
 ### Kobuki Turtlebot 2 front view
-![Kobuki Turtlebot 2 front view](/Robot-front.jpg)
+![Kobuki Turtlebot 2 front view](Robot-front.jpg)
 
 ### Kobuki Turtlebot 2 back view
-![Kobuki Turtlebot 2 back view](/Robot-back.jpg)
+![Kobuki Turtlebot 2 back view](Robot-back.jpg)
 
 ### Computing Unit
 The computing unit used in the project is a Intel NUC with a Celeron Processor. To avoid tilting
@@ -19,20 +19,20 @@ platform attached. To make this working, some 3D-printed parts had to be added. 
 is a base plate to attach the NUC to the robot:
 
 #### Front view
-![NUC front view](/NUC2.jpg)
+![NUC front view](NUC2.jpg)
 
-#### Back view
-![NUC back view](/NUC1.jpg)
+#### Bottom view
+![NUC bottom view](NUC1.jpg)
 
 #### Back view (attached)
-![NUC back view (attached)](/NUCattached1.jpg)
+![NUC back view (attached)](NUCattached1.jpg)
 
 ### Adapter for the Astra
 Another 3D-printed part is an adapter to attach a Kinect-like system called Astra. This adapter fits
 into the slot, which is normally for cable management, but by reversing the orientation
 of the platform, it can be used to attach the Astra this way:
 
-![NUC back view (attached)](/AstraAdapter.jpg)
+![NUC back view (attached)](AstraAdapter.jpg)
 
 ### Power and Wiring
 The NUC is powered by the battery of the Turtlebot and is connected to the 12V
@@ -57,9 +57,11 @@ For the simulator the stage ros package has been used. For the robot model, a pr
 Turtlebot model was used. Only the laser sensor parameters were changed to match the
 `RPLIDAR`. This is done in the `turtlebot_model.inc` at top in the ranger-section.
 The field of view (`fov`) is changed to `360`, as well as the samples. The map in the
-simulator shows the 3rd floor of the SA building at the University Duisburg-Essen,
-which is where the real robot was tested. The localization in the simulator is done by the
+simulator shows the 3rd floor of the SA building at the University of Duisburg-Essen,
+which is the place where the real robot was tested. The localization in the simulator is done by the
 fake amcl-package which provides a pseudo Monte Carlo localization.
+
+![Simulator](Simulator.png)
 
 # Localisation
 For the localization of the real robot adaptive Monte Carlo localization is used (amcl).
@@ -85,4 +87,4 @@ The planner node in `scripts/planner.py` performs high level task planning with 
 
 With the [smach_viewer](http://wiki.ros.org/smach_viewer) you can view the current state of the planning node:
  
-![WilsonROS SMACH State Machine](https://raw.githubusercontent.com/wiki/WilsonROS/wilson_ros/Developer's-Guide/WilsonROS_smach_graph.png)
+![WilsonROS SMACH State Machine](WilsonROS_smach_graph.png)
