@@ -9,7 +9,7 @@ This is the Developer's Guide. It contains the technical details of the implemen
 ## Zone Generation
 
 ## Planner
-The planner node performs high level task planning with a [SMACH state machine](http://wiki.ros.org/smach).
+The planner node in `scripts/planner.py` performs high level task planning with a [SMACH state machine](http://wiki.ros.org/smach).
 
 With the [smach_viewer](http://wiki.ros.org/smach_viewer) you can view the current state of the planning node:
  
