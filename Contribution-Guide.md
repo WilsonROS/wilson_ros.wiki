@@ -1,0 +1,1 @@
+This guide suggests ways in which you can become a part of WilsonROS.
