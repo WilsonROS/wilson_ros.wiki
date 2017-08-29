@@ -83,7 +83,7 @@ The corresponding ROS package can be used out of the box with the following para
 ## Zone Generation
 
 ## Planner
-The planner node in `scripts/planner.py` performs high level task planning with a [SMACH state machine](http://wiki.ros.org/smach).
+The planner node in `scripts/planner.py` performs high level task planning with a [SMACH state machine](http://wiki.ros.org/smach). The `SimpleActionClient`-API is used to send goal points to the [move_base action server]. The setup and configuration of the navigation stack is described in [this tutorial](http://wiki.ros.org/navigation/Tutorials/RobotSetup). We use the default move_base action server, run `rosrun move_base move_base` to start it manually (it is started by default via the launch file `launch/navigation_stack.launch` or `launch/navigation_sim.launch`). 
 
 With the [smach_viewer](http://wiki.ros.org/smach_viewer) you can view the current state of the planning node:
  
