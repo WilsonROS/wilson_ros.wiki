@@ -77,6 +77,18 @@ The corresponding ROS package can be used out of the box with the following para
 # SLAM
 
 # Coverage
+The coverage algorithm expects a map and the current position of the robot to provide the uncovered area. Historic positions are saved to determine the covered area.
+
+## Calculating the coverage area
+After the covered algorithm received a map, it searches for wall and inflates them so that the robot can maintain a minimal distance to the walls and gaps in walls that are smaller than the minimum are not flooded for the coverage.
+When the map is inflated and a initial position for the robot is known, a wavefront algorithm is executed to determine all the reachable area from the position of the robot which results in the coverage area. The difference between this area and the historic positions is published (i.e. sent to the zone generator).
+
+While processing the map, the algorithm uses the same resolution as the map provides. The incoming positioning data is used to mark the area in a constant distance to the robot as covered.
+
+## Edge cases for incoming position data
+If the coverage algorithm receives a position that is not part of the current coverage area, then this area is recalculated using the wavefront algorithm and the most recently received position as origin. The historic position data is not cleared: if this area intersects the new coverage area or if a further change of the position triggers the coverage area to go back to the first state, then the collected coverage markings are still considered.
+
+If the received position is inside of a wall it is ignored. If the position is inside of the inflation radius of a wall, the shortest path from this position to a point outside of the inflation radius is added to the coverage area and then the remaining area is calculated using the described wavefront algorithm starting from that point outside of the inflation radius.
 
 # Navigation
 
