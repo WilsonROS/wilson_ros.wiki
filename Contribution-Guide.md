@@ -29,6 +29,42 @@ Anything you can do to make bug reports more succinct or easier to reproduce hel
 You can help improve the WilsonROS guides by making them more coherent, consistent or readable, adding missing information, correcting factual errors, fixing typos, or bringing them up to date with the latest version.
 
 # Contributing to the Source Code
+First you have to setup your development environment. If you are unfamiliar with ROS, please see the [User's Guide](https://github.com/WilsonROS/wilson_ros/wiki/User's-Guide) and [Developer's Guide](https://github.com/WilsonROS/wilson_ros/wiki/Developer's-Guide).
+
+Fork the GitHub repository, clone your fork and compile the project as described in the [User's Guide](https://github.com/WilsonROS/wilson_ros/wiki/User's-Guide).
+
+Then checkout a new branch:
+```bash
+$ git checkout -b my_new_branch
+```
+
+Now get busy and add/edit code. You're on your branch now, so you can write whatever you want (make sure you're on the right branch with git branch -a). But if you're planning to submit your change back for inclusion in WilsonROS, keep a few things in mind:
+
+* Get the code right.
+* Use WilsonROS idioms and helpers.
+* Include tests that fail without your code, and pass with it.
+* Update the (surrounding) documentation, examples elsewhere, and the guides: whatever is affected by your contribution.
+
+## Follow the Coding Conventions
+WilsonROS follows a simple set of coding style conventions:
+
+* [ROS C++ Style Guide](http://wiki.ros.org/CppStyleGuide) for C++ Code
+* [ROS Python Style Guide](http://wiki.ros.org/PyStyleGuide) for Python Code
+
+## Commit Your Changes
+Please create atomic commits and write [good commit messages](https://chris.beams.io/posts/git-commit/). You can stage hunks separately with git.
+
+## Open a Pull Request
+Finally, push your commits and open a pull request:
+
+Navigate to your fork repository you just pushed to (e.g. https://github.com/your-user-name/wilson_ros) and click on "Pull Requests" seen in the right panel. On the next page, press "New pull request" in the upper right hand corner.
+
+Click on "Edit", if you need to change the branches being compared (it compares "master" by default) and press "Click to create a pull request for this comparison".
+
+Ensure the changesets you introduced are included. Fill in some details about your potential patch including a meaningful title. When finished, press "Send pull request". The WilsonROS core team will be notified about your submission.
+
+### Early feedback
+If you implement a new feature, it is a good practice to early open a pull request. This will give you the chance to discuss your implementation with the core team and other contributors. Please add a note like "early open" to your message.
 
 # License
 This Contribution Guide is based on the [Contributing to Ruby on Rails Guide](http://edgeguides.rubyonrails.org/contributing_to_ruby_on_rails.html) and  is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) License
