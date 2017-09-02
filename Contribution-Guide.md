@@ -63,7 +63,7 @@ Click on "Edit", if you need to change the branches being compared (it compares 
 
 Ensure the changesets you introduced are included. Fill in some details about your potential patch including a meaningful title. When finished, press "Send pull request". The WilsonROS core team will be notified about your submission.
 
-### Early feedback
+### Early Feedback
 If you implement a new feature, it is a good practice to early open a pull request. This will give you the chance to discuss your implementation with the core team and other contributors. Please add a note like "early open" to your message.
 
 # License
