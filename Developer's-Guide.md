@@ -99,14 +99,14 @@ With the navigation stack configured it is being used by the Planner node to seq
 
 ### Topics
 The zone generation node
-* Subscribes to topic
-** `/cells` (nav_msgs/GridCells), the coverage data
-* Publishes on
-** `/navigation_data` (custom message type `msg/NavigationData.msg`), the calculated zone & cell data
-** `/navigation_cell_grid` (nav_msgs/GridCells), the calculated cell grid (realtime)
-** `/navigation_zone_grid` (nav_msgs/GridCells), the calculated zone grid (realtime)
-** `/navigation_cell_best_match` (geometry_msgs/PoseArray), the calculated target pose for a cell
-** `/navigation_zone_best_match` (geometry_msgs/PoseArray), the center of the cell that is nearest to the zone center
+- Subscribes to topic
+  - `/cells` (nav_msgs/GridCells), the coverage data
+- Publishes on
+  - `/navigation_data` (custom message type `msg/NavigationData.msg`), the calculated zone & cell data
+  - `/navigation_cell_grid` (nav_msgs/GridCells), the calculated cell grid (realtime)
+  - `/navigation_zone_grid` (nav_msgs/GridCells), the calculated zone grid (realtime)
+  - `/navigation_cell_best_match` (geometry_msgs/PoseArray), the calculated target pose for a cell
+  - `/navigation_zone_best_match` (geometry_msgs/PoseArray), the center of the cell that is nearest to the zone center
 
 ## Planner
 The planner node in `scripts/planner.py` performs high level task planning with a [SMACH state machine](http://wiki.ros.org/smach). The `SimpleActionClient`-API is used to send goal points to the [move_base action server](http://wiki.ros.org/move_base). The setup and configuration of the navigation stack is described in [this tutorial](http://wiki.ros.org/navigation/Tutorials/RobotSetup). We use the default move_base action server, run `rosrun move_base move_base` to start it manually (it is started by default via the launch file `launch/navigation_stack.launch` or `launch/navigation_sim.launch`). 
