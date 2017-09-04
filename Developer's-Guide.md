@@ -110,6 +110,10 @@ The zone generation works as follows
 
 To build the grid for measurement-cells and zones a special class was created `wilson_ros/cell_grid_creator/CellGridCreator`. This class takes in the cell specifications and does the grid calculation on demand. The resulting grid is a list of cells with a center and the best-match point. Where as the center-point explains it self, best-match point needs to be explained as follows: With the grid overlaying the original data-grid, a situation might occur, where the center of a cell does not align with an original-grid-cell. In this case position is chosen for the other origin-grid-cells that are covered, which is nearest to the center point.
 
+![Zone generator example](Developer's-Guide/zone_generator.png)
+
+This image shows the cell and zone grid debug messages (red = zones, blue = measurement-grid). It also displays coverage data in green as well as two positions (one is the robot position, the second is the next goal send to the navgoagtion stack).
+
 ### CellGridCreator
 The CellGridCreator::createGrid() works as follows
 1. Ensure that the configured cell-size is a multiple of the original-grid-cell-size
