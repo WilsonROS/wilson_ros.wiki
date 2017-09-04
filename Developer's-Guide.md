@@ -93,6 +93,8 @@ If the received position is inside of a wall it is ignored. If the position is i
 # Navigation
 For navigation the [ROS navigation stack](http://wiki.ros.org/navigation) comes in to play. It is beeing configured and exposed via the `launch/navigation_stack.launch` file. For the meaning of the configuration files take a look at [this part](http://wiki.ros.org/navigation/Tutorials/RobotSetup#Costmap_Configuration_.28local_costmap.29_.26_.28global_costmap.29) of the navigation stack setup tutorial in the ROS wiki.      
 
+With the navigation stack configured it is being used by the Planner node to sequentially drive to all expected points on the map. These points are provided by the Zone Generation node, which bases this points on the coverage data provided. Read on for more information about the Zone Generation & Planner logic.
+
 ## Zone Generation
 
 ## Planner
