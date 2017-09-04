@@ -96,6 +96,29 @@ For navigation the [ROS navigation stack](http://wiki.ros.org/navigation) comes 
 With the navigation stack configured it is being used by the Planner node to sequentially drive to all expected points on the map. These points are provided by the Zone Generation node, which bases this points on the coverage data provided. Read on for more information about the Zone Generation & Planner logic.
 
 ## Zone Generation
+The zone generation works as follows
+1. Take in new coverage data and ensure that it contains at least 3 cells
+2. Overlay / aggregate the coverage grid with a more coarse-grained one, which are measurement-cells
+   * Coverage cell-size 0.05, the measurement cells are an odd multiple of that which is the nearest but smaller than 1 quare meter => 0.95
+   * Only cells with an overlap of at least 80% with the coverage-data is used for further computation
+3. Overlay / aggregate the measurement-cell-grid with a more coarse-grained one, which are zones
+   * Zones are approximately 10 square meters in size, with a 2 x 5 layout
+4. Derive Nagivation-Data-Message contents
+   * Only zone which overlapp measurement-cells are used
+   * For each zone the overlapping measurement-cells are selected and their best-match point (see bellow) is published
+5. Publish Navgigation-Data-Message as well as other debugging related messages
+
+To build the grid for measurement-cells and zones a special class was created `wilson_ros/cell_grid_creator/CellGridCreator`. This class takes in the cell specifications and does the grid calculation on demand. The resulting grid is a list of cells with a center and the best-match point. Where as the center-point explains it self, best-match point needs to be explained as follows: With the grid overlaying the original data-grid, a situation might occur, where the center of a cell does not align with an original-grid-cell. In this case position is chosen for the other origin-grid-cells that are covered, which is nearest to the center point.
+
+### CellGridCreator
+The CellGridCreator::createGrid() works as follows
+1. Ensure that the configured cell-size is a multiple of the original-grid-cell-size
+2. Search for the lowest & highest X/Y values
+   * This may result in a smallest/biggest point that does not match an original-grid-cell, as the search is done for x and y separately
+3. Prepare a new grid, starting from the smallest Position (based on the values) until the grids contains the biggest Position (based on values)
+4. For each known original-grid-cell, search for the matching new grid that contains it and activate that new cell
+   * So activated means: overlays at least 1 original-grid-cell
+5. Return only activated cells of the new grid in a single list
 
 ### Topics
 The zone generation node
