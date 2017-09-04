@@ -91,6 +91,7 @@ If the coverage algorithm receives a position that is not part of the current co
 If the received position is inside of a wall it is ignored. If the position is inside of the inflation radius of a wall, the shortest path from this position to a point outside of the inflation radius is added to the coverage area and then the remaining area is calculated using the described wavefront algorithm starting from that point outside of the inflation radius.
 
 # Navigation
+For navigation the [ROS navigation stack](http://wiki.ros.org/navigation) comes in to play. It is beeing configured and exposed via the `launch/navigation_stack.launch` file. For the meaning of the configuration files take a look at [this part] (http://wiki.ros.org/navigation/Tutorials/RobotSetup#Costmap_Configuration_.28local_costmap.29_.26_.28global_costmap.29) of the navigation stack setup tutorial in the ROS wiki.      
 
 ## Zone Generation
 
