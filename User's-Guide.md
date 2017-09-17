@@ -1,6 +1,59 @@
 # Getting Started with WilsonROS
+TODO
 
-# Other
+## How to Install ROS on Ubuntu
+TODO
+
+### With VM (easy, only simulator)
+TODO
+
+### With Ubuntu 16.04 (recommended)
+TODO
+
+## Create catkin Workspace
+TODO
+
+## Clone Repository into catkin Workspace
+TODO
+
+## Starting Nodes
+TODO
+
+### Simulator
+TODO
+
+### Turtlebot 2
+TODO
+
+### Start Each Node Separately
+TODO
+
+## Shutdown the Robot Gracefully
+TODO
+
+# Moving the Robot
+TODO
+# Using rviz
+TODO
+
+## Starting rviz
+TODO
+
+## Mapping Visualization
+TODO
+
+## Coverage Visualization
+TODO
+
+## Navigation Visualization
+TODO
+
+# Floor Mapping
+TODO
+
+# Floor Navigation
+TODO
+
 ## Fixing the initial position of the robot
 The initial position is used and published by AMCL. It can be configured by editing the `launch/amcl.launch` file.
 But first one needs to know the new position. This can be achieved as follows
