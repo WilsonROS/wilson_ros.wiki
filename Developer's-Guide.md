@@ -80,7 +80,7 @@ The corresponding ROS package can be used out of the box with the following para
 The coverage algorithm expects a map and the current position of the robot to provide the uncovered area. Historic positions are saved to determine the covered area.
 
 ## Calculating the coverage area
-After the covered algorithm received a map, it searches for wall and inflates them so that the robot can maintain a minimal distance to the walls and gaps in walls that are smaller than the minimum are not flooded for the coverage.
+After the covered algorithm received a map, it searches for walls and inflates them so that the robot can maintain a minimal distance to the walls. Gaps in walls that are smaller than the minimum are not flooded for the coverage.
 When the map is inflated and a initial position for the robot is known, a wavefront algorithm is executed to determine all the reachable area from the position of the robot which results in the coverage area. The difference between this area and the historic positions is published (i.e. sent to the zone generator).
 
 While processing the map, the algorithm uses the same resolution as the map provides. The incoming positioning data is used to mark the area in a constant distance to the robot as covered.
