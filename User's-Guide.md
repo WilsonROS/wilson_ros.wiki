@@ -1,19 +1,22 @@
 # Getting Started with WilsonROS
 TODO
 
-## How to Install ROS
+## Install ROS
 TODO
 
 ### With VM (easy, only simulator)
 TODO
 
-### With Ubuntu 16.04 (recommended)
+### On Ubuntu 16.04 (recommended)
 TODO
 
 ## Create catkin Workspace
 TODO
 
 ## Clone Repository into catkin Workspace
+TODO
+
+## Build Project with catkin_make
 TODO
 
 ## Starting Nodes
