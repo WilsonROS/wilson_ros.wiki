@@ -1,7 +1,7 @@
 # Getting Started with WilsonROS
 TODO
 
-## How to Install ROS on Ubuntu
+## How to Install ROS
 TODO
 
 ### With VM (easy, only simulator)
