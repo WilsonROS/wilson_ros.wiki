@@ -1,23 +1,46 @@
 # Getting Started with WilsonROS
-TODO
+## Installing ROS kinetic
+ROS kinetic can be installed as described [here](http://wiki.ros.org/kinetic/Installation).
 
-## Install ROS
-TODO
+A VM with an ubuntu with pre-installed ROS can be found here: [PC-Setup ROS-Kinetic](https://github.com/ros-industrial/industrial_training/wiki/PC-Setup---ROS-Kinetic)
 
-### With VM (easy, only simulator)
-TODO
+## Requirements for WilsonROS
+WilsonROS requires some packages which can be installed e.g. on ubuntu using this command:
+```bash
+sudo apt-get -y install ros-kinetic-openslam-gmapping ros-kinetic-smach-viewer
+```
 
-### On Ubuntu 16.04 (recommended)
-TODO
+## Initialization and compiling WilsonROS
+Create a directory and initialize a workspace for WilsonROS
+```bash
+mkdir -p wilsonros/src
+cd wilsonros/src
+catkin_init_workspace
+```
 
-## Create catkin Workspace
-TODO
+Clone the repository into the `src` folder
+```bash
+git clone https://github.com/WilsonROS/wilson_ros
+```
 
-## Clone Repository into catkin Workspace
-TODO
+Go to the `wilsonros` folder and compile the project.
+```bash
+cd ..
+catkin_make
+```
+It may appear that `catkin_make` fails at first, repeating this command can solve the issue.
 
-## Build Project with catkin_make
-TODO
+### Preparing the environment
+The environment variables for WilsonROS can be set persistently using this commands, assuming that the workspace folder was created in the home directory:
+```bash
+cat - >> ~/.bashrc <<EOF
+export ROS_MASTER_URI=http://10.42.0.1:11311/
+cd ~/wilsonros/
+source ./devel/setup.bash
+EOF
+
+source ~/.bashrc
+```
 
 ## Starting Nodes
 TODO
