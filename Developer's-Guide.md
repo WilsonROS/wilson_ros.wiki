@@ -34,6 +34,13 @@ of the platform, it can be used to attach the Astra this way:
 
 ![NUC back view (attached)](Developer's-Guide/AstraAdapter.jpg)
 
+### Stand-Off for the RPLIDAR
+As laser scanner the RPLIDAR A2 is used, which has a coverage of 360 degree and
+one sample per degree. This had also be attached onto the robot, which as well needed
+a 3D-printed part, so it could measure without having the Astra in the field of view:
+
+![PRLIDAR mount](Developer's-Guide/AllAttached.jpg)
+
 ### Power and Wiring
 The NUC is powered by the battery of the Turtlebot and is connected to the 12V
 output. For the data connection between the robot and the NUC, a USB-B cable is
