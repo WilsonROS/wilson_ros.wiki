@@ -57,7 +57,7 @@ deliver the necessary current.
 | Model Name / Number | Price | Link to Manufacturer |
 | ------------ | ----- | -------------------- |
 | Intel® NUC-Kit NUC5CPYH | 110€ | [Intel](https://www.intel.de/content/www/de/de/products/boards-kits/nuc/kits/nuc5cpyh.html) |
-| TurtleBot 2 - Essentials Mobile Robot Platform | 1.500 € | [Turtlebot 2](https://nodna.de/TurtleBot-2-Essentials-Mobile-Robot-Platform) |
+| TurtleBot 2 - Essentials Mobile Robot Platform | 1.500 € | [Turtlebot 2](http://www.turtlebot.com/turtlebot2/) |
 | Orbbec Astra / Astra2015R2 | 150$ | [Orbbec Astra](https://orbbec3d.com/product-astra/) |
 | PRLIDAR A2 | 500€ | [PRLIDAR A2](https://www.slamtec.com/en/Lidar) |
 
