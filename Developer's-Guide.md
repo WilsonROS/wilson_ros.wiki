@@ -26,6 +26,7 @@ is a base plate to attach the NUC to the robot:
 
 #### Back view (attached)
 ![NUC back view (attached)](Developer's-Guide/NUCattached1.jpg)
+[NUC Base Plate stl-file](Developer's-Guide/3DModels/Base_Plate.stl)
 
 ### Adapter for the Astra
 Another 3D-printed part is an adapter to attach a Kinect-like system called Astra. This adapter fits
@@ -33,6 +34,7 @@ into the slot, which is normally for cable management, but by reversing the orie
 of the platform, it can be used to attach the Astra this way:
 
 ![NUC back view (attached)](Developer's-Guide/AstraAdapter.jpg)
+[Astra mounting adapter stl-file](Developer's-Guide/3DModels/Kinect-Holder.stl)
 
 ### Stand-Off for the RPLIDAR
 As laser scanner the RPLIDAR A2 is used, which has a coverage of 360 degree and
@@ -40,6 +42,8 @@ one sample per degree. This had also be attached onto the robot, which as well n
 a 3D-printed part, so it could measure without having the Astra in the field of view:
 
 ![PRLIDAR mount](Developer's-Guide/AllAttached.jpg)
+[PRLIDAR mount stl-file](Developer's-Guide/3DModels/PRLIDAR_A2_Holder_2.stl)
+
 
 ### Power and Wiring
 The NUC is powered by the battery of the Turtlebot and is connected to the 12V
