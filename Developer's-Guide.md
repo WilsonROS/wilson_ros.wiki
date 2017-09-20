@@ -52,6 +52,15 @@ used. The Astra and the RPLIDAR are connected via USB to the NUC. The
 RPLIDAR is attached to a so called ”charging capable” USB-port, which is able to
 deliver the necessary current.
 
+## Parts list
+
+| Model Name / Number | Price | Link to Manufacturer |
+| ------------ | ----- | -------------------- |
+| Intel® NUC-Kit NUC5CPYH | 110€ | [Intel](https://www.intel.de/content/www/de/de/products/boards-kits/nuc/kits/nuc5cpyh.html) |
+| TurtleBot 2 - Essentials Mobile Robot Platform | 1.500 € | [Turtlebot 2](https://nodna.de/TurtleBot-2-Essentials-Mobile-Robot-Platform) |
+| Orbbec Astra / Astra2015R2 | 150$ | [Orbbec Astra](https://orbbec3d.com/product-astra/) |
+| PRLIDAR A2 | 500€ | [PRLIDAR A2](https://www.slamtec.com/en/Lidar) |
+
 ## Initial Setup
 The initial setup was already done by Kuboki. The robot only has to be connected
 to the same Wifi. To facilitate the startup, a `.launch`-file has been written, 
@@ -60,7 +69,7 @@ which contains the following:
 ```xml
 TODO
 ```
-It starts up the robot, after that the `RPLIDAR` and than creates a `tf` for the laser
+It starts up the robot, after that the RPLIDAR and than creates a tf for the laser
 sensor, which is about 3cm above the ground.
 
 # Simulator
