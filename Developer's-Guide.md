@@ -95,16 +95,16 @@ The corresponding ROS package can be used out of the box with the following para
 * `global_frame_id = map` to set the global frame identifier
 
 # SLAM
-The robot uses the gmapping package which provides a laser-based Simultaneous Localization And Mapping (SLAM). With the use of slam_gmapping the robot can create a map (for instance a building floorplan). The gmapping algorithm reads laser scans and odometry of the robot and computes a map. For further information about gmapping please visit http://wiki.ros.org/gmapping.
+The robot uses the gmapping package which provides a laser-based Simultaneous Localization And Mapping (SLAM). The gmapping algorithm reads laser scans and odometry of the robot and computes a map (for instance a building floorplan). For further information about gmapping please visit http://wiki.ros.org/gmapping.
 
 ## Changed parameters
-* name="maxUrange" value="16.0"
-* name="temporalUpdate" value="3.0" 
-* map parameters
-** name="xmin" value="-50.0"
-** name="ymin" value="-50.0"
-** name="xmax" value="50.0"
-** name="ymax" value="50.0"
+* name="maxUrange" value="16.0"   -   As the robot is built for indoor use, the range of laser beams is cropped to this value.
+* name="temporalUpdate" value="3.0"   -     Every 3 seconds after the processed scan a new scan is performed.
+* map parameters:   -   Changed the map size to the values listed below
+  ~ name="xmin" value="-50.0"
+  ~ name="ymin" value="-50.0"
+  ~ name="xmax" value="50.0"
+  ~ name="ymax" value="50.0"
 
 
 # Coverage
