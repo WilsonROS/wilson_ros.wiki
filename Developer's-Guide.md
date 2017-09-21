@@ -101,10 +101,10 @@ The robot uses the gmapping package which provides a laser-based Simultaneous Lo
 * name="maxUrange" value="16.0"   -   As the robot is built for indoor use, the range of laser beams is cropped to this value.
 * name="temporalUpdate" value="3.0"   -     Every 3 seconds after the processed scan a new scan is performed.
 * map parameters   -   Changed the map size to the values listed below:
-  ~ name="xmin" value="-50.0"
-  ~ name="ymin" value="-50.0"
-  ~ name="xmax" value="50.0"
-  ~ name="ymax" value="50.0"
+  *  name="xmin" value="-50.0"
+  * name="ymin" value="-50.0"
+  * name="xmax" value="50.0"
+  * name="ymax" value="50.0"
 * other parameters are equal to the default
 
 
