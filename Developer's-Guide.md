@@ -105,7 +105,7 @@ The robot uses the gmapping package which provides a laser-based Simultaneous Lo
   ~ name="ymin" value="-50.0"
   ~ name="xmax" value="50.0"
   ~ name="ymax" value="50.0"
-
+* other parameters are equal to the default
 
 
 # Coverage
