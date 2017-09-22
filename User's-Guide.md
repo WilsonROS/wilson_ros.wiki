@@ -67,21 +67,21 @@ TODO
 
 ## Mapping Visualization
 ![Mapping Visualization](User's-Guide/rviz_vizualization_mapping.png)
-To get this visualization in rviz during the mapping-part run the following command via ssh on the robot (for ssh instruction look above):
+To get this visualization in rviz during the mapping-part run the following command locally inside the workspace:
 ```bash
 roslaunch wilson_ros visualization_mapping.launch
 ```
 
 ## Coverage Visualization
 ![Coverage Visualization](User's-Guide/rviz_vizualization_coverage.png)
-To get this visualization in rviz during the coverage&navigation-part run the following command via ssh on the robot (for ssh instruction look above):
+To get this visualization in rviz during the coverage&navigation-part run the following command locally inside the workspace:
 ```bash
 roslaunch wilson_ros visualization_coverage.launch
 ```
 
 ## Navigation Visualization
 ![Navigation Visualization](User's-Guide/rviz_vizualization_navigation.png)
-To get this visualization in rviz during the coverage&navigation-part run the following command via ssh on the robot (for ssh instruction look above):
+To get this visualization in rviz during the coverage&navigation-part run the following command locally inside the workspace:
 ```bash
 roslaunch wilson_ros visualization_navigation.launch
 ```
@@ -107,6 +107,7 @@ In the third connection run the following command:
 ```bash
 roslaunch wilson_ros navigation_minimal.launch
 ```
+If you want to visualize the coverage / navigation data you may use rviz as described above.
 
 ## Fixing the initial position of the robot
 The initial position is used and published by AMCL. It can be configured by editing the `launch/amcl.launch` file.
