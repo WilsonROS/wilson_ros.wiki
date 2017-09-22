@@ -87,10 +87,26 @@ roslaunch wilson_ros visualization_navigation.launch
 ```
 
 # Floor Mapping
+To create a map run the following command via ssh on the robot:
+```bash
+roslaunch wilson_ros mapping.launch
+```
 TODO
 
 # Floor Navigation
-TODO
+To start the coverage&navigation process you need 3 ssh connections to the robot.
+In the first connection run the following command:
+```bash
+roslaunch wilson_ros coverage.launch
+```
+In the second connection run the following command:
+```bash
+roslaunch wilson_ros boot_minimal.launch
+```
+In the third connection run the following command:
+```bash
+roslaunch wilson_ros navigation_minimal.launch
+```
 
 ## Fixing the initial position of the robot
 The initial position is used and published by AMCL. It can be configured by editing the `launch/amcl.launch` file.
