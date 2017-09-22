@@ -5,3 +5,7 @@ These are the WilsonROS Guides. Those guides are designed to help you getting st
 * [User's Guide](User's-Guide)
 * [Developer's Guide](Developer's-Guide)
 * [Contribution Guide](Contribution-Guide)
+
+## Slides
+
+The slides of our project presentation: [Download](resources/UGRsFinalPresentation.pdf)
