@@ -67,12 +67,24 @@ TODO
 
 ## Mapping Visualization
 ![Mapping Visualization](User's-Guide/rviz_vizualization_mapping.png)
+To get this visualization in rviz during the mapping-part run the following command via ssh on the robot (for ssh instruction look above):
+```bash
+roslaunch wilson_ros visualization_mapping.launch
+```
 
 ## Coverage Visualization
 ![Coverage Visualization](User's-Guide/rviz_vizualization_coverage.png)
+To get this visualization in rviz during the coverage&navigation-part run the following command via ssh on the robot (for ssh instruction look above):
+```bash
+roslaunch wilson_ros visualization_coverage.launch
+```
 
 ## Navigation Visualization
 ![Navigation Visualization](User's-Guide/rviz_vizualization_navigation.png)
+To get this visualization in rviz during the coverage&navigation-part run the following command via ssh on the robot (for ssh instruction look above):
+```bash
+roslaunch wilson_ros visualization_navigation.launch
+```
 
 # Floor Mapping
 TODO
