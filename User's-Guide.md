@@ -66,13 +66,13 @@ TODO
 TODO
 
 ## Mapping Visualization
-TODO
+![Mapping Visualization](User's-Guide/rviz_vizualization_mapping.png)
 
 ## Coverage Visualization
-TODO
+![Coverage Visualization](User's-Guide/rviz_vizualization_coverage.png)
 
 ## Navigation Visualization
-TODO
+![Navigation Visualization](User's-Guide/rviz_vizualization_navigation.png)
 
 # Floor Mapping
 TODO
