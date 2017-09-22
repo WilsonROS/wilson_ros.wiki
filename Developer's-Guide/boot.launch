@@ -1,0 +1,13 @@
+<launch>
+
+	<include file="$(find kobuki_node)/launch/robot_with_tf.launch"/>
+
+	<include file="$(find turtlebot_bringup)/launch/includes/2dsensor/rplidar.launch"/>
+
+	<!-- Forcing static transformations -->
+        <!-- static_transform_publisher x y z yaw pich roll frame_id frame_child_id period[miliseconds]-->
+
+	
+        <node pkg="tf" type="static_transform_publisher" name="base_link_base_laser_link_tf" args="0.0 0.0 0.3 3.14159 0.0 0.0 /base_link /rplidar_laser_link 100" />
+
+</launch>
