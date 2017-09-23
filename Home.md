@@ -8,4 +8,8 @@ These are the WilsonROS Guides. Those guides are designed to help you getting st
 
 ## Slides
 
-The slides of our project presentation: [Download](resources/UGRsFinalPresentation.pdf)
+The slides of our project presentations:
+
+* [Final Presentation](resources/UGRsFinalPresentation.pdf)
+* [Marketing Presentation](resources/UGRs_WilsonROS_Prevent_Loss_of_your_Cashflow.pdf)
+* [Technical Presentation](resource/UGRsTechnicalPresentation.pdf)
