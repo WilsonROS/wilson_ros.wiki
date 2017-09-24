@@ -73,7 +73,7 @@ The user can use the keys ...:
 * 'a' or 'A' or 'KEY_LEFT'  - to move to left
 * 'd' or 'D' or 'KEY_RIGHT' - to move to right.  
 
-The robot moves straight ahead or backwards with a speed of 0.05 (float) and moves to left or right with a speed of 0.33 (float).
+The robot moves straight ahead or backwards with a speed of 0.05 (double) and moves to left or right with a speed of 0.33 (double).
 
 To end moving the robot just abort the controller with CTRL-C on the terminal where you started it.
 
