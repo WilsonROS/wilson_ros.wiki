@@ -61,9 +61,13 @@ TODO
 The robot is moving in most cases autonomously. Only in the mapping process the robot needs to be guided. A controller is added to the project ('src/controller/') to move the robot. To control the robot run the following command locally inside the workspace:
 ```bash
 rosrun wilson_ros controller
-```
-It connects to the rosmaster and starts a controller.
-Now the user can use the keys:
+```  
+It connects to the rosmaster and opens the following window.  
+  
+![WilsonRos Controller](User's-Guide/WilsonROS_Controller.png)  
+This window is the controller. When the window is focused, the user can move the robot.    
+
+Now the user can use the keys ...:
 * 'w' or 'W' or 'KEY_UP'    - to move straight ahead 
 * 's' or 'S' or 'KEY_DOWN'  - to move backwards
 * 'a' or 'A' or 'KEY_LEFT'  - to move to left
