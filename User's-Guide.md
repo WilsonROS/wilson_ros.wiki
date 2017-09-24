@@ -58,7 +58,20 @@ TODO
 TODO
 
 # Moving the Robot
-TODO
+The robot is moving in most cases autonomously. Only in the mapping process the robot needs to be guided. A controller is added to the project ('src/controller/') to move the robot. To control the robot run the following command locally inside the workspace:
+```bash
+rosrun wilson_ros controller
+```
+It connects to the rosmaster and starts a controller.
+Now the user can use the keys:
+* 'w' or 'W' or 'KEY_UP'    - to move straight ahead 
+* 's' or 'S' or 'KEY_DOWN'  - to move backwards
+* 'a' or 'A' or 'KEY_LEFT'  - to move to left
+* 'd' or 'D' or 'KEY_RIGHT' - to move to right.
+To end moving the robot just abort the controller with CTRL-C on the terminal where you started it.
+
+
+
 # Using rviz
 TODO
 
@@ -91,7 +104,11 @@ To create a map run the following command via ssh on the robot:
 ```bash
 roslaunch wilson_ros mapping.launch
 ```
-TODO
+The laser sensor is now scanning the environment. The robot also begins to build a map from the receiving scans. In the next step you can move the robot (for more information how to move the robot see above). Do not move the robot too hastily. This can cause some problems during the mapping and at the end the map can contain some fuzzy sections which means that coverage cannot be carried out effectively. Since the robot has cropped laser beams, it is recommended to visit every location on the floor. The map will be even better if visited every possible location and return back to the initial position. 
+Using the visualization on rviz you can follow the mapping process on your laptop locally.
+* Hint: Do not forget that the laser is mounted at a certain height. So it is possible that some low obstacles can be not identified.
+
+TODO Where is the map saved?
 
 # Floor Navigation
 To start the coverage&navigation process you need 3 ssh connections to the robot.
