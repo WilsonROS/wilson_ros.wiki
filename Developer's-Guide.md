@@ -95,7 +95,7 @@ The corresponding ROS package can be used out of the box with the following para
 * `global_frame_id = map` to set the global frame identifier
 
 # SLAM
-The robot uses the gmapping package which provides a laser-based Simultaneous Localization And Mapping (SLAM). The gmapping algorithm reads laser scans and odometry of the robot and computes a map (for instance a building floorplan). For further information about gmapping please visit http://wiki.ros.org/gmapping.
+The robot uses the gmapping package which provides a laser-based Simultaneous Localization And Mapping (SLAM). The gmapping algorithm reads laser scans and odometry of the robot and computes a map (for instance a building floorplan). For further information about gmapping please visit http://wiki.ros.org/gmapping. In the [User's Guide](https://github.com/WilsonROS/wilson_ros/wiki/User's-Guide) (section Floor Mapping) you will find instructions how to use gmapping for this project.
 
 ## Changed parameters
 * name="maxUrange" value="16.0"   -   As the robot is built for indoor use, the range of laser beams is cropped to this value.
@@ -106,6 +106,10 @@ The robot uses the gmapping package which provides a laser-based Simultaneous Lo
   * name="xmax" value="50.0"
   * name="ymax" value="50.0"
 * other parameters are equal to the default
+
+## Replacing/Modifying SLAM
+* The parameters for mapping can be found in the file 'slam_gmapping_pr2.launch' located in the 'launch' - folder. They can be changed as required. In some cases it has to be modified to the specific environment. So don't be afraid to play with the parameters.
+* In the 'src' - folder is the code for the gmapping. It can be changed if necessary or replaced with an other mapping algorithm. In case of replacing gmapping don't forget to change the launch-files 'mapping.launch' and lam_gmapping_pr2.launch' located in the 'launch' - folder.
 
 
 # Coverage
