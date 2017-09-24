@@ -109,7 +109,7 @@ The laser sensor is now scanning the environment. The robot also begins to build
   
 Using the visualization on rviz you can follow the mapping process on your laptop locally.  
   
-The following images shows a step by step visualization of the building floor.
+The following images shows a step by step visualization of a building floor.
   
 
 ![Mapping Example Visualization 1](User's-Guide/mapping-example1.png)  
