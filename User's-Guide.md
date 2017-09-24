@@ -63,7 +63,7 @@ The robot is moving in most cases autonomously. Only in the mapping process the 
 rosrun wilson_ros controller
 ```  
 It connects to the rosmaster and opens the following window.  
-  0.05
+
 ![WilsonRos Controller](User's-Guide/WilsonROS_Controller.png)  
 This window is the controller. When the window is focused, the user can move the robot.    
 
