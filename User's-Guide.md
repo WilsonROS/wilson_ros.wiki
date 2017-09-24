@@ -63,7 +63,7 @@ The robot is moving in most cases autonomously. Only in the mapping process the 
 rosrun wilson_ros controller
 ```  
 It connects to the rosmaster and opens the following window.  
-  
+  0.05
 ![WilsonRos Controller](User's-Guide/WilsonROS_Controller.png)  
 This window is the controller. When the window is focused, the user can move the robot.    
 
@@ -72,6 +72,8 @@ The user can use the keys ...:
 * 's' or 'S' or 'KEY_DOWN'  - to move backwards
 * 'a' or 'A' or 'KEY_LEFT'  - to move to left
 * 'd' or 'D' or 'KEY_RIGHT' - to move to right.  
+
+The robot moves straight ahead or backwards with a speed of 0.05 (float) and moves to left or right with a speed of 0.33 (float).
 
 To end moving the robot just abort the controller with CTRL-C on the terminal where you started it.
 
