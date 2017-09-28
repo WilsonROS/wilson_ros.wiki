@@ -54,12 +54,12 @@ deliver the necessary current.
 
 ## Parts list
 
-| Model Name / Number | Price | Link to Manufacturer |
-| ------------ | ----- | -------------------- |
-| Intel® NUC-Kit NUC5CPYH | 110€ | [Intel](https://www.intel.de/content/www/de/de/products/boards-kits/nuc/kits/nuc5cpyh.html) |
-| TurtleBot 2 - Essentials Mobile Robot Platform | 1.500 € | [Turtlebot 2](http://www.turtlebot.com/turtlebot2/) |
-| Orbbec Astra / Astra2015R2 | 150$ | [Orbbec Astra](https://orbbec3d.com/product-astra/) |
-| PRLIDAR A2 | 500€ | [PRLIDAR A2](https://www.slamtec.com/en/Lidar) |
+| Part | Price |
+| ------------ | ----- |
+| [Intel® NUC-Kit NUC5CPYH](https://www.intel.de/content/www/de/de/products/boards-kits/nuc/kits/nuc5cpyh.html) | 110€ |
+| [TurtleBot 2 - Essentials Mobile Robot Platform](http://www.turtlebot.com/turtlebot2/) | 1.500€ |
+| [Orbbec Astra / Astra2015R2](https://orbbec3d.com/product-astra/) | 150$ |
+| [PRLIDAR A2](https://www.slamtec.com/en/Lidar) | 500€ |
 
 ## Initial Setup
 The initial setup was already done by Kuboki. The robot only has to be connected
