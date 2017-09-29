@@ -12,4 +12,4 @@ The slides of our project presentations:
 
 * [Final Presentation](resources/UGRsFinalPresentation.pdf)
 * [Marketing Presentation](resources/UGRs_WilsonROS_Prevent_Loss_of_your_Cashflow.pdf)
-* [Technical Presentation](resource/UGRsTechnicalPresentation.pdf)
+* [Technical Presentation](resources/UGRsTechnicalPresentation.pdf)
