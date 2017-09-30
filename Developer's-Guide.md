@@ -107,7 +107,7 @@ The corresponding ROS package can be used out of the box with the following para
 * `global_frame_id = map` to set the global frame identifier
 
 # SLAM
-The robot uses the gmapping package which provides a laser-based Simultaneous Localization And Mapping (SLAM). The gmapping algorithm reads laser scans and odometry of the robot and computes a map (for instance a building floorplan). For further information about gmapping please visit http://wiki.ros.org/gmapping. In the [User's Guide](https://github.com/WilsonROS/wilson_ros/wiki/User's-Guide) (section Floor Mapping) you will find instructions how to use gmapping for this project.
+The robot uses the gmapping package which provides a laser-based Simultaneous Localization And Mapping (SLAM). The gmapping algorithm reads laser scans and odometry of the robot and computes a map (for instance a building floorplan). For further information about gmapping please visit http://wiki.ros.org/gmapping. In the [User's Guide](https://github.com/WilsonROS/wilson_ros/wiki/User's-Guide#floor-mapping) you will find instructions how to use gmapping for this project.
 
 ## Changed parameters
 * name="maxUrange" value="16.0"   -   As the robot is built for indoor use, the range of laser beams is cropped to this value.
